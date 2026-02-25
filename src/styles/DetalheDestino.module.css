@@ -1,0 +1,53 @@
+.article {
+  display: grid;
+  gap: 14px;
+}
+
+.back {
+  width: fit-content;
+  text-decoration: none;
+  color: #cfd7ff;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(232, 236, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.back:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+}
+
+.banner {
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(232, 236, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+  height: 320px;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.title {
+  margin: 6px 0 0;
+  font-size: 30px;
+  color: #ffffff;
+}
+
+.highlight {
+  margin: 0;
+  color: #a9b6ff;
+  font-weight: 800;
+}
+
+.text {
+  margin: 0;
+  color: rgba(232, 236, 255, 0.85);
+  line-height: 1.7;
+  max-width: 900px;
+}
